@@ -1,2 +1,37 @@
-# MajorMUD-Reforged-Beta
-Public beta releases of MajorMUD Reforged
+# MajorMUD Reforged
+
+## Public Beta
+
+MajorMUD Reforged is currently in active development.
+
+This beta is being released for public testing. Expect bugs,
+unfinished features, and behavior that may not yet exactly match
+the original MajorMUD.
+
+## Download
+
+Download the newest version from the Releases section.
+
+## Please Report
+
+If you find something wrong, please let me know.
+
+I'm especially looking for:
+
+- Crashes
+- MajorMUD behavior that doesn't match the original
+- MegaMUD compatibility problems
+- Commands that behave incorrectly
+- Combat problems
+- Spells or abilities behaving incorrectly
+- Mapping/pathing problems
+- Editor problems
+- Installation problems
+- Features you think should be changed
+- Features you would like added
+
+Please include what you were doing when the problem occurred.
+
+## Important
+
+This is beta software and is not considered a finished release.

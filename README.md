@@ -30,7 +30,7 @@ I'm especially looking for:
 - Features you think should be changed
 - Features you would like added
 
-Please include what you were doing when the problem occurred.
+Please include what you were doing when the problem occurred. If you discover a fix please include that also as this is a project for the community.
 
 ## Important
 

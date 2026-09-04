@@ -1,8 +1,8 @@
-# MajorMUD Reforged
+# RealmGate
 
 ## Public Beta
 
-MajorMUD Reforged is currently in active development.
+RealmGate is currently in active development.
 
 This beta is being released for public testing. Expect bugs,
 unfinished features, and behavior that may not yet exactly match
@@ -19,7 +19,7 @@ If you find something wrong, please let me know.
 I'm especially looking for:
 
 - Crashes
-- MajorMUD behavior that doesn't match the original
+- Behavior that doesn't match the original
 - MegaMUD compatibility problems
 - Commands that behave incorrectly
 - Combat problems

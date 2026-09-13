@@ -36,4 +36,4 @@ Please include what you were doing when the problem occurred. If you discover a 
 
 This is beta software and is not considered a finished release.
 
-I would also like to thank Syntax for his dedication to the Majormud community, the Creator of Megamud, the guys over at OmniverseBBS, and all of the other creators of Majormud programs. If not for them then this project would not have been possible without it.
+I would also like to thank Syntax for his dedication to the Majormud community, the Creator of Megamud, the guys over at OmniverseBBS, all of the other creators of programs and the sysops for keeping the game alive. If not for them then this project would not have been possible.
